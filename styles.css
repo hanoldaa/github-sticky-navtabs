@@ -1,0 +1,9 @@
+.copilot-pr-sticky-tabs-wrapper {
+  border-top: 1px solid var(--borderColor-default, rgba(240, 246, 252, 0.1));
+  margin-top: 8px;
+  padding-top: 8px;
+}
+
+.copilot-pr-sticky-tabs-nav {
+  min-height: 32px;
+}
